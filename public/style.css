@@ -1,0 +1,9 @@
+body{
+    background-color: #9c3c3c;
+}
+.heading{
+    background-color: #5a0c0c;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    justify-content: center;
+}
