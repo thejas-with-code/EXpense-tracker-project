@@ -1,9 +1,22 @@
 body{
-    background-color: #9c3c3c;
+    background-color: #f3f8f7;
 }
 .heading{
-    background-color: #5a0c0c;
-    color: rgb(255, 255, 255);
-    padding: 10px;
+    
+    color: rgb(13, 18, 13);
+    text-align: center;
+    font-size: 60px;
     justify-content: center;
 }
+.welcome{
+    color:rgb(40, 35, 65);
+    text-align: center;
+    font-size: 20px;
+}
+.log-btn{
+    text-align: center;
+    margin-top:10px
+    text-vertical: center;
+    color: black;
+}
+
